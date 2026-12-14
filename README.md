@@ -22,6 +22,21 @@ Designed for writers and creators who work best in the dark — focused, deliber
 omarchy theme install https://github.com/LiteraryUniverse/omarchy-codex-theme
 ```
 
+## Night Index
+
+[![Night Index wallpaper](backgrounds/night-index.jpg)](backgrounds/intros/night-index.mp4)
+
+Stardust rises from an open book and lights a spiral galaxy. [Watch the intro](backgrounds/intros/night-index.mp4).
+
+With Codex active, press `SUPER+CTRL+SPACE` and choose `night-index.jpg`.
+Omarchy remembers the selection. The new scene and the LU designs (bg1, bg6, bg8)
+have silent 2.4-second intros that play once on desktop login and when switching
+to the wallpaper. Use `omarchy theme bg intro disable` to keep the stills or
+`omarchy theme bg intro enable` to restore motion.
+
+Papercraft icons use LU pink and gold. The [LU setup](https://github.com/LiteraryUniverse/lu-omarchy)
+adds a matching quill and stars for the Literary Universe web app.
+
 ## Matching blog theme
 
 Your blog on [Literary Universe](https://www.literaryuniverse.com) can match this desktop:

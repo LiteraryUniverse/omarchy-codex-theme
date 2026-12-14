@@ -39,3 +39,8 @@ bright_magenta = "#FFB0E8"
 # Terminal text selection keeps the LU pink identity
 selection_background = "#FF83D5"
 selection_foreground = "#1B1A1A"
+
+# Carry the ribbon onto the login screen and Papercraft icons.
+splash_accent = "#FF83D5"
+icon_main = "#FF83D5"
+icon_mark = "#D4A843"
