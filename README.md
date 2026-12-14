@@ -32,6 +32,15 @@ The gold tooling lights up from the spine of the book. A four-pointed star rises
 This is the first wallpaper on a fresh install. If Omarchy remembers another
 background, press `SUPER+CTRL+SPACE` and choose `01-lodestar.jpg`.
 
+## First Light
+
+[![First Light wallpaper](backgrounds/02-first-light.jpg)](backgrounds/intros/02-first-light.mp4)
+
+Luca Ulstane and Lunea Unariel find a star between the pages. Its light catches the gold medallion and travels to the corners of the binding.
+[Watch the intro](backgrounds/intros/02-first-light.mp4).
+
+Press `SUPER+CTRL+SPACE` and choose `02-first-light.jpg` for the mascot illustration.
+
 ## Night Index
 
 [![Night Index wallpaper](backgrounds/night-index.jpg)](backgrounds/intros/night-index.mp4)
@@ -39,7 +48,7 @@ background, press `SUPER+CTRL+SPACE` and choose `01-lodestar.jpg`.
 Stardust rises from an open book and lights a spiral galaxy. [Watch the intro](backgrounds/intros/night-index.mp4).
 
 With Codex active, press `SUPER+CTRL+SPACE` and choose `night-index.jpg`.
-Omarchy remembers the selection. Both scenes and the LU designs (bg1, bg6, bg8)
+Omarchy remembers the selection. All three scenes and the LU designs (bg1, bg6, bg8)
 have silent 2.4-second intros that play once on desktop login and when switching
 to the wallpaper. Use `omarchy theme bg intro disable` to keep the stills or
 `omarchy theme bg intro enable` to restore motion.
