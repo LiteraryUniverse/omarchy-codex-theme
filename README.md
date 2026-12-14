@@ -22,6 +22,16 @@ Designed for writers and creators who work best in the dark — focused, deliber
 omarchy theme install https://github.com/LiteraryUniverse/omarchy-codex-theme
 ```
 
+## Art Deco · Lodestar
+
+[![Lodestar wallpaper](backgrounds/01-lodestar.jpg)](backgrounds/intros/01-lodestar.mp4)
+
+The gold tooling lights up from the spine of the book. A four-pointed star rises above the fan of pages, with the LU pink bookmark below.
+[Watch the intro](backgrounds/intros/01-lodestar.mp4).
+
+This is the first wallpaper on a fresh install. If Omarchy remembers another
+background, press `SUPER+CTRL+SPACE` and choose `01-lodestar.jpg`.
+
 ## Night Index
 
 [![Night Index wallpaper](backgrounds/night-index.jpg)](backgrounds/intros/night-index.mp4)
@@ -29,7 +39,7 @@ omarchy theme install https://github.com/LiteraryUniverse/omarchy-codex-theme
 Stardust rises from an open book and lights a spiral galaxy. [Watch the intro](backgrounds/intros/night-index.mp4).
 
 With Codex active, press `SUPER+CTRL+SPACE` and choose `night-index.jpg`.
-Omarchy remembers the selection. The new scene and the LU designs (bg1, bg6, bg8)
+Omarchy remembers the selection. Both scenes and the LU designs (bg1, bg6, bg8)
 have silent 2.4-second intros that play once on desktop login and when switching
 to the wallpaper. Use `omarchy theme bg intro disable` to keep the stills or
 `omarchy theme bg intro enable` to restore motion.
