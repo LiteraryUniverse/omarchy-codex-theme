@@ -41,6 +41,13 @@ Luca Ulstane and Lunea Unariel find a star between the pages. Its light catches 
 
 Press `SUPER+CTRL+SPACE` and choose `02-first-light.jpg` for the mascot illustration.
 
+## Valley at Night
+
+[![Valley at Night wallpaper](backgrounds/valley-at-night.jpg)](backgrounds/intros/valley-at-night.mp4)
+
+A ribbon of light winds through the valley as the stars above the book towers brighten.
+[Watch the intro](backgrounds/intros/valley-at-night.mp4).
+
 ## Night Index
 
 [![Night Index wallpaper](backgrounds/night-index.jpg)](backgrounds/intros/night-index.mp4)
@@ -48,7 +55,7 @@ Press `SUPER+CTRL+SPACE` and choose `02-first-light.jpg` for the mascot illustra
 Stardust rises from an open book and lights a spiral galaxy. [Watch the intro](backgrounds/intros/night-index.mp4).
 
 With Codex active, press `SUPER+CTRL+SPACE` and choose `night-index.jpg`.
-Omarchy remembers the selection. All three scenes and the LU designs (bg1, bg6, bg8)
+Omarchy remembers the selection. All four scenes and the LU designs (bg1, bg6, bg8)
 have silent 2.4-second intros that play once on desktop login and when switching
 to the wallpaper. Use `omarchy theme bg intro disable` to keep the stills or
 `omarchy theme bg intro enable` to restore motion.
